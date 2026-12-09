@@ -49,6 +49,7 @@ jobs:
                 compose="CentOS-Stream-10"
                 context="CentOS Stream 10"
                 tmt_plan="/c10s"
+            fi
           else
             if [ "${{ matrix.os }}" == "rhel8" ]; then
               compose="RHEL-8.10.0-Nightly"
@@ -62,6 +63,7 @@ jobs:
               compose="RHEL-10-Nightly"
               context="RHEL10"
               tmt_plan="/rhel10-docker$"
+            fi
           fi
           echo "api_key=$api_key" >> "$GITHUB_OUTPUT"
           echo "branch=$branch" >> "$GITHUB_OUTPUT"
